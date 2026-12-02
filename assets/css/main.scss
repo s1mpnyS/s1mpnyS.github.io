@@ -211,3 +211,30 @@
 .post article > h2 {
   margin-top: 2.5rem;
 }
+
+// Theme colour: light blue instead of the default al-folio purple.
+// Blocks of colour use the light blue; link text uses a deeper blue so it stays readable on white.
+:root {
+  --global-theme-color: #4a9fe0;
+  --global-hover-color: #2b7bbf;
+  --global-code-bg-color: rgba(74, 159, 224, 0.07);
+  --site-link-color: #2b7bbf;
+}
+html[data-theme="dark"] {
+  --global-theme-color: #8ecaf5;
+  --global-hover-color: #b3dcf9;
+  --site-link-color: #8ecaf5;
+}
+.post a:not(.badge):not(.btn),
+.news a,
+.publications a,
+footer a,
+.contact-note a {
+  color: var(--site-link-color);
+}
+.post a:not(.badge):not(.btn):hover,
+.news a:hover,
+.publications a:hover,
+footer a:hover {
+  color: var(--global-hover-color);
+}
